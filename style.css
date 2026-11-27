@@ -1,21 +1,127 @@
-header{
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+header {
     max-width: 1200px;
-    margin: auto;
+    margin: 0 auto;
+    padding: 20px 0;
+    border-bottom: 2px solid #f0f7f9;
     justify-content: space-between;
     display: flex;
     align-items: center;
 }
-.list{
-    display:flex;
-    gap: 30px;
-}
-.menu{
-    display: flex;
-    gap:20px;
+
+header img {
+    width: 130px;
 }
 
-.btn{
+.list {
     display: flex;
-    justify-content:space-between;
+    gap: 35px;
+    align-items: center;
+}
+
+.list p {
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    position: relative;
+}
+
+.list p:nth-child(3)::after {
+    content: "HOT";
+    position: absolute;
+    top: -15px;
+    right: -25px;
+    background-color: #ff4d4f;
+    color: white;
+    font-size: 9px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 10px;
+}
+
+.menu {
+    display: flex;
     gap: 20px;
+    align-items: center;
+}
+
+.menu p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    cursor: pointer;
+}
+
+button {
+    background-color: #8BAC3E;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #769632;
+}
+
+.section1 {
+    max-width: 1200px;
+    margin: 60px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.section1 > div {
+    max-width: 500px;
+}
+
+.section1 h1 {
+    font-size: 52px;
+    color: #8BAC3E;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.section1 p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.btn {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.btn button:last-child {
+    background-color: transparent;
+    color: #333;
+}
+
+.btn button:last-child:hover {
+    color: #8BAC3E;
+    background-color: transparent;
+}
+
+.section1 > img {
+    max-width: 45%;
+    object-fit: contain;
 }

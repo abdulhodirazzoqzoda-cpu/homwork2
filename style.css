@@ -1,0 +1,21 @@
+header{
+    max-width: 1200px;
+    margin: auto;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+.list{
+    display:flex;
+    gap: 30px;
+}
+.menu{
+    display: flex;
+    gap:20px;
+}
+
+.btn{
+    display: flex;
+    justify-content:space-between;
+    gap: 20px;
+}
